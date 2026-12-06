@@ -1,0 +1,6 @@
+outputs/
+__pycache__/
+.ipynb_checkpoints/
+free-spoken-digit-dataset/
+*.keras
+*.weights.h5
